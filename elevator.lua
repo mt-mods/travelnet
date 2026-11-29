@@ -43,31 +43,31 @@ function travelnet.show_nearest_elevator(pos, owner_name, param2)
 	end
 
 	local direction_strings = {
-		S("m to the right"),
-		S("m behind this elevator and"),
-		S("m to the left"),
-		S("m in front of this elevator and")
+		function(dist) return S("@1 m to the right", dist) end,
+		function(dist) return S("@1 m behind this elevator", dist) end,
+		function(dist) return S("@1 m to the left", dist) end,
+		function(dist) return S("@1 m in front of this elevator", dist) end
 	}
 	local direction_indexes = { x=param2+1, z=((param2+1) % 4)+1 }
 
 	-- Should X or Z be displayed first?
 	local direction_order = ({ [0]={"z","x"}, [1]={"x","z"} })[param2 % 2]
 
-	local text = S("Your nearest elevator network is located") .. " "
-
-	for index, direction in ipairs(direction_order) do
+	local parts = {}
+	for _, direction in ipairs(direction_order) do
 		local nearest_dist_direction = nearest_dist[direction]
 		local direction_index = direction_indexes[direction]
 		if nearest_dist_direction < 0 then
 			direction_index = ((direction_indexes[direction]+1) % 4)+1
 		end
-		text = text .. tostring(math.abs(nearest_dist_direction)) .. " " .. direction_strings[direction_index]
-		if index == 1 then text = text .. " " end
+		table.insert(parts, direction_strings[direction_index](tostring(math.abs(nearest_dist_direction))))
 	end
 
-	core.chat_send_player(owner_name, text .. S(", located at x") ..
-			("=%f, z=%f. "):format(pos.x + nearest_dist.x, pos.z + nearest_dist.z) ..
-			S("This elevator here will start a new shaft/network."))
+	core.chat_send_player(owner_name,
+			S("Your nearest elevator network is located @1 and @2, at x=@3, z=@4. " ..
+				"This elevator here will start a new shaft/network.",
+				parts[1], parts[2],
+				tostring(pos.x + nearest_dist.x), tostring(pos.z + nearest_dist.z)))
 end
 
 
