@@ -339,3 +339,51 @@ msgstr "Reisenetzbox"
 msgid "Travelnet-Box (unconfigured)"
 msgstr "Reisenetzbox (nicht konfiguriert)"
 
+#: mod.conf
+msgid "Travelnet"
+msgstr ""
+
+#: mod.conf
+msgid ""
+"Network of teleporter-boxes that allows easy travelling to other boxes on "
+"the same network."
+msgstr ""
+
+#: elevator.lua:67
+msgid ""
+"Your nearest elevator network is located @1 and @2, at x=@3, z=@4. This "
+"elevator here will start a new shaft/network."
+msgstr ""
+
+#: formspecs.lua:87
+#: formspecs.lua:130
+msgid "Delete"
+msgstr ""
+
+#: formspecs.lua:90
+msgid "Example: \"my house\", \"mine\", \"shop\"..."
+msgstr ""
+
+#: formspecs.lua:97
+msgid "If unsure, use \"@1\"."
+msgstr ""
+
+#: formspecs.lua:100
+msgid "Leave this as is unless you know what you're doing."
+msgstr ""
+
+#: formspecs.lua:252
+msgid "Position:"
+msgstr ""
+
+#: formspecs.lua:253
+msgid "Up"
+msgstr ""
+
+#: formspecs.lua:254
+msgid "Down"
+msgstr ""
+
+#: formspecs.lua:266
+msgid "Edit"
+msgstr ""
