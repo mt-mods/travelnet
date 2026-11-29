@@ -330,13 +330,19 @@ travelnet.remove_box_message = function(oldmetadata, digger)
 		core.chat_send_player(digger_name, removal_message)
 	end
 end
-travelnet.remove_box = function(_, _, oldmetadata, digger)
+travelnet.remove_box = function(pos, _, oldmetadata, digger)
 	local success, reason = travelnet.remove_box_action(oldmetadata)
+	local digger_name = digger and digger:get_player_name() or ""
 
 	if success then
+		travelnet.log("action", "removing station '" .. oldmetadata.fields["station_name"] ..
+			"' from network '" .. oldmetadata.fields["station_network"] ..
+			"' of player '" .. oldmetadata.fields["owner"] ..
+			"' by '" .. digger_name ..
+			"' at " .. (pos and core.pos_to_string(pos) or "unknown position"))
 		travelnet.remove_box_message(oldmetadata, digger)
-	else
-		core.chat_send_player(digger:get_player_name(), S("Error") .. ": " ..reason)
+	elseif digger_name ~= "" then
+		core.chat_send_player(digger_name, S("Error") .. ": " ..reason)
 	end
 end
 

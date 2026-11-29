@@ -91,6 +91,10 @@ return function (node_info, fields, player)
 			return false, reason
 		end
 
+		travelnet.log("action", "removing missing station '" .. fields.target ..
+			"' from network '" .. node_info.props.station_network ..
+			"' of player '" .. node_info.props.owner_name ..
+			"' (triggered by '" .. player_name .. "')")
 		travelnet.remove_box_message(oldmetadata, player)
 	else
 		-- add player model offset
