@@ -28,7 +28,9 @@ travelnet = {
 	default_network = "net1"
 }
 
-travelnet.log = function(c, msg) core.log(c, "[travelnet] " .. msg) end
+travelnet.log = function(c, msg)
+	core.log(c, "[travelnet] " .. msg)
+end
 travelnet.player_formspec_data = {}
 travelnet.path = core.get_modpath(core.get_current_modname())
 
@@ -89,18 +91,19 @@ end
 
 if travelnet.travelnet_effect_enabled then
 	core.register_entity("travelnet:effect", {
-		hp_max = 1,
-		physical = false,
-		weight = 5,
-		collisionbox = { -0.4, -0.5, -0.4, 0.4, 1.5, 0.4 },
-		visual = "upright_sprite",
-		visual_size = { x=1, y=2 },
-		textures = { "travelnet_flash.png" }, -- number of required textures depends on visual
-		spritediv = { x=1, y=1 },
-		initial_sprite_basepos = { x=0, y=0 },
-		is_visible = true,
-		makes_footstep_sound = false,
-		automatic_rotate = true,
+		initial_properties = {
+			hp_max = 1,
+			physical = false,
+			collisionbox = { -0.4, -0.5, -0.4, 0.4, 1.5, 0.4 },
+			visual = "upright_sprite",
+			visual_size = { x=1, y=2 },
+			textures = { "travelnet_flash.png" }, -- number of required textures depends on visual
+			spritediv = { x=1, y=1 },
+			initial_sprite_basepos = { x=0, y=0 },
+			is_visible = true,
+			makes_footstep_sound = false,
+			automatic_rotate = true,
+		},
 
 		anz_rotations = 0,
 

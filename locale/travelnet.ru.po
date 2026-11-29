@@ -1,0 +1,324 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "The give player is not a player"
+msgstr ""
+
+msgid "There is no player with interact privilege named '@1'. Aborting."
+msgstr "Нет игрока с привилегией «interact» по имени «@1». Отмена."
+
+msgid "Please provide a name for this station."
+msgstr "Укажите название этой станции."
+
+msgid ""
+"Please provide the name of the network this station ought to be connected to."
+msgstr "Укажите название сети, к которой добавить эту станцию."
+
+msgid ""
+"You do not have the travelnet_attach priv which is required to attach your "
+"box to the network of someone else. Aborting."
+msgstr ""
+"У вас нет привилегии «travelnet_attach», которая необходима для добавки "
+"вашего телепорта в сеть другого игрока. Отмена."
+
+msgid ""
+"A station named '@1' already exists on this network. Please choose a "
+"different name!"
+msgstr "Станция «@1» уже существует в этой сети. Попробуйте другое имя!"
+
+msgid ""
+"Network '@1', already contains the maximum number (@2) of allowed stations "
+"per network. Please choose a different/new network name."
+msgstr ""
+"Сеть «@1», уже содержит максимальное количество (@2) разрешенных станций на "
+"сеть. Выберите друю сеть (иное имя сети)."
+
+msgid ""
+"Station '@1' has been added to the network '@2', which now consists of @3 "
+"station(s)."
+msgstr ""
+"Станция «@1» была добавлена в сеть «@2», которая теперь состоит из @3 "
+"станций."
+
+msgid "at @1 m"
+msgstr "на @1 м"
+
+msgid "Station '@1' on network '@2' (owned by @3) ready for usage."
+msgstr "Станция «@1» на сеть «@2» (пренадлежит @3) готова к использованию."
+
+msgid "This station does not have a network."
+msgstr ""
+
+msgid "This station is already the first one on the list."
+msgstr "Эта станция уже первая в списке."
+
+msgid "This station is already the last one on the list."
+msgstr "Эта станция уже последнея в списке."
+
+msgid "This @1 belongs to @2. You can't edit it."
+msgstr ""
+
+msgid "This @1 belongs to @2. You can't remove it."
+msgstr "Этот @1 принадлежит @2."
+
+msgid "You do not have enough room in your inventory."
+msgstr "В вашем инвентаре недостаточно места."
+
+msgid "Please click on the target you want to travel to."
+msgstr "Пожалуйста, выберите цель, куда вы хотели бы попасть."
+
+msgid "Update failed! Resetting this box on the travelnet."
+msgstr "Обновление не выполнено! Нстройки телепорта сброшенны."
+
+msgid "Station '@1' has been reattached to the network '@2'."
+msgstr "Станция «@1» присоеденён к сети «@2»."
+
+msgid "Station '@1' does not exist (anymore?) on this network."
+msgstr "Станция «@1» в этой сети (больше?) не существует."
+
+msgid "You are not allowed to travel to this station."
+msgstr ""
+
+msgid "Invalid data or node."
+msgstr ""
+
+msgid "Station \"@1\" already exists on network \"@2\"."
+msgstr "Станция «@1» уже существует в сети «@2»."
+
+msgid "Station does exist."
+msgstr ""
+
+msgid "Station \"@1\" has been renamed to \"@2\" on network \"@3\"."
+msgstr "Станция «@1» переименована в «@2» в сети «@3»."
+
+msgid "Unknown node."
+msgstr ""
+
+msgid "Please provide a station name."
+msgstr "Укажите название этой станции."
+
+msgid "Please provide a network name."
+msgstr "Укажите имя сети."
+
+msgid "Please provide an owner."
+msgstr "Укажите владельца."
+
+msgid "You don't have permission to change the owner of this travelnet"
+msgstr ""
+
+msgid "Station \"@1\" already exists on network \"@2\" of player \"@3\"."
+msgstr "Станция \"@1\" уже существует в сети \"@2\" игрока \"@3\"."
+
+msgid ""
+"Network \"@1\", already contains the maximum number (@2) of allowed stations "
+"per network. Please choose a different network name."
+msgstr ""
+"Сеть «@1» уже содержит максимальное количество (@2) разрешенных станций в "
+"сети. Выберите другое имя сети."
+
+msgid "Station does not have network."
+msgstr ""
+
+msgid ""
+"Station \"@1\" has been renamed to \"@2\", moved from network \"@3\" to "
+"network \"@4\" and from owner \"@5\" to owner \"@6\"."
+msgstr ""
+"Станция «@1» была переименована в «@2», перенесена из сети «@3» в сеть «@4» "
+"и от владельца «@5» к владельцу «@6»."
+
+msgid ""
+"Station \"@1\" has been renamed to \"@2\" and moved from network \"@3\" to "
+"network \"@4\"."
+msgstr ""
+"Станция «@1» была переименована в «@2» и перенесена из сети «@3» в сеть «@4»."
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Elevator door (open)"
+msgstr "Дверь лифта (открыта)"
+
+msgid "Elevator door (closed)"
+msgstr "Дверь лифта (закрыта)"
+
+msgid ""
+"Congratulations! This is your first elevator. You can build an elevator "
+"network by placing further elevators somewhere above or below this one. Just "
+"make sure that the x and z coordinate are the same."
+msgstr ""
+"Поздравляем! Это ваш первый лифт. Вы можете построить сеть лифтов, разместив "
+"дополнительные лифты выше или ниже этого лифта. Только убедитесь, что "
+"координаты x и z совпадают."
+
+msgid ""
+"This elevator will automatically connect to the other elevators you have "
+"placed at different heights. Just enter a station name and click on "
+"\"store\" to set it up. Or just punch it to set the height as station name."
+msgstr ""
+"Этот лифт будет автоматически подключен к другим лифтам, которые размещены "
+"на разных высотах. После установки можете ввести название лифта и нажать "
+"\"сохранить\". Или просто ударьте его, чтобы установить высоту в качестве "
+"названия лифта."
+
+msgid ""
+"This is your first elevator. It differs from travelnet networks by only "
+"allowing movement in vertical direction (up or down). All further elevators "
+"which you will place at the same x,z coordinates at different heights will "
+"be able to connect to this elevator."
+msgstr ""
+"Это ваш первый лифт. Он отличается от сети телепортов только тем что "
+"движение ограниченно в вертикальном направлении (вверх или вниз). Все "
+"дополнительные лифты, которые вы будете размещать в тех же координатах (x, "
+"z) на разных высотах, будут подключены к этому лифту."
+
+msgid "@1 m to the right"
+msgstr "@1 м справа"
+
+msgid "@1 m behind this elevator"
+msgstr "@1 м за этим лифтом"
+
+msgid "@1 m to the left"
+msgstr "@1 м слева"
+
+msgid "@1 m in front of this elevator"
+msgstr "@1 м перед этим лифтом"
+
+msgid "Your nearest elevator network is located @1 and @2, at x"
+msgstr ""
+"@3, z=@4. This elevator here will start a new shaft/network.=Ваша ближайшая "
+"сеть лифтов находится @1 и @2, на x=@3, z=@4. Этот лифт составит новую сеть."
+
+msgid "Elevator"
+msgstr "Лифт"
+
+msgid "Elevator (unconfigured)"
+msgstr "Лифт (без настройки)"
+
+msgid "Not enough vertical space to place the travelnet box!"
+msgstr "Недостаточно вертикального места, чтобы разместить телепорт!"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Exit"
+msgstr "Выход"
+
+msgid "Configure this travelnet station"
+msgstr "НАСТРОЙКИ СТАНЦИИ"
+
+msgid "Remove station"
+msgstr "Удалить станцию"
+
+msgid "Name of this station:"
+msgstr "Имя этой станции:"
+
+msgid ""
+"What do you call this place here? Example: \"my first house\", \"mine\", "
+"\"shop\"..."
+msgstr ""
+
+msgid "Assign to network:"
+msgstr ""
+
+msgid "You can have more than one network. If unsure, use \"@1\"."
+msgstr "Вы можете иметь несколько сетей. Если вы не уверены, используйте \"@1\"."
+
+msgid "Owned by:"
+msgstr "Пренадлежит:"
+
+msgid "Unless you know what you are doing, leave this as is."
+msgstr "Если вы не знаете для чего это, оставить все как есть."
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Configure this elevator station"
+msgstr "Настроить эту лифтовую станцию"
+
+msgid "Elevator:"
+msgstr "Лифт:"
+
+msgid "Travelnet-Box:"
+msgstr "Телепорт:"
+
+msgid "Assigned to Network:"
+msgstr "Присоеденён к сети:"
+
+msgid "Click on target to travel there:"
+msgstr "Выберите цель, чтобы переместится:"
+
+msgid "Position in list:"
+msgstr "Позиция:"
+
+msgid "move up"
+msgstr "▲ вверх"
+
+msgid "move down"
+msgstr "▼ вниз"
+
+msgid "Edit station"
+msgstr "Изменить станцию"
+
+msgid "<<"
+msgstr ""
+
+msgid "<"
+msgstr ""
+
+msgid "Page @1/@2"
+msgstr ""
+
+msgid ">"
+msgstr ""
+
+msgid ">>"
+msgstr ""
+
+msgid "travelnet box"
+msgstr ""
+
+msgid "elevator"
+msgstr ""
+
+msgid "locked travelnet"
+msgstr ""
+
+msgid "locked elevator"
+msgstr ""
+
+msgid "Could not find information about the station that is to be removed."
+msgstr "Не удалось найти информацию о станции, для удаления."
+
+msgid "Could not find the station that is to be removed."
+msgstr "Не удалось найти станцию, для удаления."
+
+msgid "Station '@1' has been REMOVED from the network '@2'."
+msgstr "Станция «@1» УДАЛЕНА из сети «@2»."
+
+msgid "There is something wrong with the configuration of this station."
+msgstr "С конфигурацией этой станции что-то не так."
+
+msgid "[travelnet] migrating from json-file to mod-storage"
+msgstr ""
+
+msgid "[travelnet] migrating from serialize-file to mod-storage"
+msgstr ""
+
+msgid "allows to attach travelnet boxes to travelnets of other players"
+msgstr "позволяет присоеденять телепорты к сетям других игроков"
+
+msgid "allows to dig travelnet boxes which belog to nets of other players"
+msgstr "позволяет убирать телепорты других игроков"
+
+msgid "Travelnet-Box"
+msgstr "Телепорт"
+
+msgid "Travelnet-Box (unconfigured)"
+msgstr "Телепорт (без настройки)"
+

@@ -23,7 +23,9 @@ function travelnet.formspecs.current(options, player_name)
 end
 
 function travelnet.formspecs.error_message(options)
-	if not options then options = {} end
+	if not options then
+		options = {}
+	end
 	return ([[
 			formspec_version[6]
 			size[10,4]
@@ -45,7 +47,9 @@ function travelnet.formspecs.error_message(options)
 end
 
 function travelnet.formspecs.edit_travelnet(options)
-	if not options then options = {} end
+	if not options then
+		options = {}
+	end
 
 	return ([[
 		formspec_version[6]
@@ -100,7 +104,9 @@ function travelnet.formspecs.edit_travelnet(options)
 end
 
 function travelnet.formspecs.edit_elevator(options)
-	if not options then options = {} end
+	if not options then
+		options = {}
+	end
 	return ([[
 		formspec_version[6]
 		size[12,5.2]
@@ -130,7 +136,9 @@ function travelnet.formspecs.edit_elevator(options)
 end
 
 function travelnet.formspecs.primary(options, player_name)
-	if not options then options = {} end
+	if not options then
+		options = {}
+	end
 	-- add name of station + network + owner + update-button
 	local formspec = ([[
 			formspec_version[6]

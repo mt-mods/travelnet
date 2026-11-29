@@ -1,0 +1,3 @@
+[linter]
+# `mesecon` comes from the optional mesecons mod, `creative` is checked for at runtime
+globals = ["mesecon", "creative"]

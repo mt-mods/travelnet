@@ -1,0 +1,327 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "The give player is not a player"
+msgstr ""
+
+msgid "There is no player with interact privilege named '@1'. Aborting."
+msgstr ""
+"No hay un jugador llamado '@1' con privilegios de interacción. Abortando."
+
+msgid "Please provide a name for this station."
+msgstr "Por favor proporciona un nombre para esta estación."
+
+msgid ""
+"Please provide the name of the network this station ought to be connected to."
+msgstr "Por favor especifique el nombre de la red a la cual conectarse."
+
+msgid ""
+"You do not have the travelnet_attach priv which is required to attach your "
+"box to the network of someone else. Aborting."
+msgstr ""
+"No tienes el privilegio 'travelnet_attach' requerido para acoplar tu cabina "
+"a la red de otros. Abortando."
+
+msgid ""
+"A station named '@1' already exists on this network. Please choose a "
+"different name!"
+msgstr ""
+"Ya existe una estación llamada '@1' en ésta red. Por favor, ¡elija un nombre "
+"diferente!"
+
+msgid ""
+"Network '@1', already contains the maximum number (@2) of allowed stations "
+"per network. Please choose a different/new network name."
+msgstr ""
+"La red '@1', ya contiene la cantidad máxima (@2) de estaciones permitidas. "
+"Por favor elija un nombre de red diferente/nuevo."
+
+msgid ""
+"Station '@1' has been added to the network '@2', which now consists of @3 "
+"station(s)."
+msgstr ""
+"La estación '@1' ha sido añadida a la red '@2', la cual consta de @3 "
+"estación(es)."
+
+msgid "at @1 m"
+msgstr "en @1 m"
+
+msgid "Station '@1' on network '@2' (owned by @3) ready for usage."
+msgstr "La estación '@1' en la red '@2' (pertenece a @3) listo para usar."
+
+msgid "This station does not have a network."
+msgstr ""
+
+msgid "This station is already the first one on the list."
+msgstr "Ésta estación ya es la primera en la lista."
+
+msgid "This station is already the last one on the list."
+msgstr "Ésta estación ya es la última en la lista."
+
+msgid "This @1 belongs to @2. You can't edit it."
+msgstr ""
+
+msgid "This @1 belongs to @2. You can't remove it."
+msgstr "Éste @1 pertenece a @2. No lo puedes quitar."
+
+msgid "You do not have enough room in your inventory."
+msgstr "No tienes suficiente espacio en el inventario."
+
+msgid "Please click on the target you want to travel to."
+msgstr "Por favor haz clic en el destino al cual quieres viajar."
+
+msgid "Update failed! Resetting this box on the travelnet."
+msgstr "¡Actualización fallida! Reiniciando ésta cabina de viaje."
+
+msgid "Station '@1' has been reattached to the network '@2'."
+msgstr "La estación '@1' ha sido reacoplado a la red '@2'."
+
+msgid "Station '@1' does not exist (anymore?) on this network."
+msgstr "La estación '@1' ya no existe (mas?) en ésta red."
+
+msgid "You are not allowed to travel to this station."
+msgstr ""
+
+msgid "Invalid data or node."
+msgstr ""
+
+msgid "Station \"@1\" already exists on network \"@2\"."
+msgstr "La estación \"@1\" ya existe en la red \"@2\"."
+
+msgid "Station does exist."
+msgstr ""
+
+msgid "Station \"@1\" has been renamed to \"@2\" on network \"@3\"."
+msgstr "La estación \"@1\" ha sido renombrada a \"@2\" en la red \"@3\"."
+
+msgid "Unknown node."
+msgstr ""
+
+msgid "Please provide a station name."
+msgstr "Por favor proporciona un nombre para esta estación."
+
+msgid "Please provide a network name."
+msgstr "Por favor especifique el nombre de la red."
+
+msgid "Please provide an owner."
+msgstr "Por favor especifique el dueño."
+
+msgid "You don't have permission to change the owner of this travelnet"
+msgstr ""
+
+msgid "Station \"@1\" already exists on network \"@2\" of player \"@3\"."
+msgstr "La estación \"@1\" ya existe en la red \"@2\" del jugador \"@3\""
+
+msgid ""
+"Network \"@1\", already contains the maximum number (@2) of allowed stations "
+"per network. Please choose a different network name."
+msgstr ""
+"La red \"@1\", ya contiene la cantidad máxima (@2) de estaciones permitidas. "
+"Por favor elija un nombre de red diferente/nuevo."
+
+msgid "Station does not have network."
+msgstr ""
+
+msgid ""
+"Station \"@1\" has been renamed to \"@2\", moved from network \"@3\" to "
+"network \"@4\" and from owner \"@5\" to owner \"@6\"."
+msgstr ""
+"La estación \"@1\" ha sido renombrada a \"@2\", movida de la red \"@3\" a la "
+"red \"@4\" y del propietario \"@5\" al propietario \"@6\"."
+
+msgid ""
+"Station \"@1\" has been renamed to \"@2\" and moved from network \"@3\" to "
+"network \"@4\"."
+msgstr ""
+"La estación \"@1\" ha sido renombrada a \"@2\", movida de la red \"@3\" a la "
+"red \"@4\"."
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Elevator door (open)"
+msgstr "Puerta de elevador (abierta)"
+
+msgid "Elevator door (closed)"
+msgstr "Puerta de elevador (cerrada)"
+
+msgid ""
+"Congratulations! This is your first elevator. You can build an elevator "
+"network by placing further elevators somewhere above or below this one. Just "
+"make sure that the x and z coordinate are the same."
+msgstr ""
+"¡Felicidades! Éste es tu primer elevador. Puedes construir una red de "
+"elevadores colocando más elevadores en algún lugar arriba o abajo de éste. "
+"Asegúrate de que las coordenadas X y Z sean las mismas."
+
+msgid ""
+"This elevator will automatically connect to the other elevators you have "
+"placed at different heights. Just enter a station name and click on "
+"\"store\" to set it up. Or just punch it to set the height as station name."
+msgstr ""
+"Éste elevador se conectará automáticamente a otros elevadores que hayas "
+"colocado a diferentes alturas. Simplemente ingresa un nombre para la "
+"estación y haz clic en \"guardar\" para configurarlo, o golpéalo para usar "
+"la altura como nombre."
+
+msgid ""
+"This is your first elevator. It differs from travelnet networks by only "
+"allowing movement in vertical direction (up or down). All further elevators "
+"which you will place at the same x,z coordinates at different heights will "
+"be able to connect to this elevator."
+msgstr ""
+"Éste es tu primer elevador. Se diferencia de las cabinas de viaje en que "
+"solamente permite movimiento vertical (arriba o abajo). Los elevadores que "
+"coloque en las mismas coordenadas X,Z se conectarán a éste elevador."
+
+msgid "@1 m to the right"
+msgstr "@1 m a la derecha"
+
+msgid "@1 m behind this elevator"
+msgstr "@1 m detrás de éste elevador"
+
+msgid "@1 m to the left"
+msgstr "@1 m a la izquierda"
+
+msgid "@1 m in front of this elevator"
+msgstr "@1 m delante de éste elevador"
+
+msgid "Your nearest elevator network is located @1 and @2, at x"
+msgstr ""
+"@3, z=@4. This elevator here will start a new shaft/network.=La red de "
+"elevadores más cercana se ubica @1 y @2, en x=@3, z=@4. Éste elevador "
+"comenzará una nueva red."
+
+msgid "Elevator"
+msgstr "Elevador"
+
+msgid "Elevator (unconfigured)"
+msgstr "Elevador (sin configurar)"
+
+msgid "Not enough vertical space to place the travelnet box!"
+msgstr "¡No hay espacio vertical suficiente para colocar la cabina de viaje!"
+
+msgid "Back"
+msgstr "Atras"
+
+msgid "Exit"
+msgstr "Salir"
+
+msgid "Configure this travelnet station"
+msgstr "Configurar ésta estación"
+
+msgid "Remove station"
+msgstr "Quitar estación"
+
+msgid "Name of this station:"
+msgstr "Nombre de ésta estación:"
+
+msgid ""
+"What do you call this place here? Example: \"my first house\", \"mine\", "
+"\"shop\"..."
+msgstr ""
+
+msgid "Assign to network:"
+msgstr ""
+
+msgid "You can have more than one network. If unsure, use \"@1\"."
+msgstr "Puedes tener más de una red. Si no estás seguro, usa \"@1\"."
+
+msgid "Owned by:"
+msgstr "Propiedad de:"
+
+msgid "Unless you know what you are doing, leave this as is."
+msgstr "A menos que sepas lo que estás haciendo, deja esto como está."
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Configure this elevator station"
+msgstr "Configurar ésta estación de elevador"
+
+msgid "Elevator:"
+msgstr "Elevador:"
+
+msgid "Travelnet-Box:"
+msgstr "Cabina de viaje:"
+
+msgid "Assigned to Network:"
+msgstr "Asignado a la red:"
+
+msgid "Click on target to travel there:"
+msgstr "Has clic en un destino para viajar allí:"
+
+msgid "Position in list:"
+msgstr "Posición en la lista:"
+
+msgid "move up"
+msgstr "subir"
+
+msgid "move down"
+msgstr "bajar"
+
+msgid "Edit station"
+msgstr "Editar estación"
+
+msgid "<<"
+msgstr ""
+
+msgid "<"
+msgstr ""
+
+msgid "Page @1/@2"
+msgstr ""
+
+msgid ">"
+msgstr ""
+
+msgid ">>"
+msgstr ""
+
+msgid "travelnet box"
+msgstr ""
+
+msgid "elevator"
+msgstr ""
+
+msgid "locked travelnet"
+msgstr ""
+
+msgid "locked elevator"
+msgstr ""
+
+msgid "Could not find information about the station that is to be removed."
+msgstr "No se encontró información acerca de la estación a quitar."
+
+msgid "Could not find the station that is to be removed."
+msgstr "No se encontró la estación a quitar."
+
+msgid "Station '@1' has been REMOVED from the network '@2'."
+msgstr "La estación '@1' ha sido QUITADA de la red '@2'."
+
+msgid "There is something wrong with the configuration of this station."
+msgstr "Hay un error en la configuración de ésta estación."
+
+msgid "[travelnet] migrating from json-file to mod-storage"
+msgstr ""
+
+msgid "[travelnet] migrating from serialize-file to mod-storage"
+msgstr ""
+
+msgid "allows to attach travelnet boxes to travelnets of other players"
+msgstr "Permite adjuntar cajas de viaje a redes de otros jugadores"
+
+msgid "allows to dig travelnet boxes which belog to nets of other players"
+msgstr "Permite cavar cabinas de viaje pertenecientes a redes de otros jugadores"
+
+msgid "Travelnet-Box"
+msgstr "Cabina de viaje"
+
+msgid "Travelnet-Box (unconfigured)"
+msgstr "Cabina de viaje (sin configurar)"
+
