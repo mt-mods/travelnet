@@ -5,8 +5,8 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: de\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"PO-Revision-Date: 2026-12-01 20:46+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 02:38+0000\n"
+"Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "travelnet/de/>\n"
 "X-Generator: Weblate 2026.8.1\n"
@@ -38,13 +38,14 @@ msgid ""
 "A station named '@1' already exists on this network. Please choose a "
 "different name!"
 msgstr ""
-"Eine Reisenetzbox namens „@1“ existiert bereits in diesem Netzwerk. Abbruch."
+"Eine Reisenetzbox namens „@1“ existiert bereits in diesem Netzwerk. Bitte "
+"wählen Sie einen anderen Namen!"
 
 msgid ""
 "Network '@1', already contains the maximum number (@2) of allowed stations "
 "per network. Please choose a different/new network name."
 msgstr ""
-"Netzwerk „@1“ enthält bereits die maixmale Anzahl (@2) an erlaubten "
+"Netzwerk „@1“ enthält bereits die maximale Anzahl (@2) an erlaubten "
 "Stationen pro Netzwerk. Bitte wählen Sie einen anderen bzw. neuen "
 "Netzwerknamen."
 
@@ -346,13 +347,15 @@ msgstr "Reisenetzbox (nicht konfiguriert)"
 
 #: mod.conf
 msgid "Travelnet"
-msgstr ""
+msgstr "Reisenetz"
 
 #: mod.conf
 msgid ""
 "Network of teleporter-boxes that allows easy travelling to other boxes on "
 "the same network."
 msgstr ""
+"Netzwerk aus Teleporterboxen, mit denen mal leicht zu anderen Boxen des "
+"selben Netzwerks reisen kann."
 
 #: elevator.lua:67
 msgid ""
@@ -363,32 +366,32 @@ msgstr ""
 #: formspecs.lua:87
 #: formspecs.lua:130
 msgid "Delete"
-msgstr ""
+msgstr "Entfernen"
 
 #: formspecs.lua:90
 msgid "Example: \"my house\", \"mine\", \"shop\"..."
-msgstr ""
+msgstr "Beispiel: „Mein Haus“, „Mine“, „Kaufladen“, …"
 
 #: formspecs.lua:97
 msgid "If unsure, use \"@1\"."
-msgstr ""
+msgstr "Wenn unsicher, „@1“ benutzen."
 
 #: formspecs.lua:100
 msgid "Leave this as is unless you know what you're doing."
-msgstr ""
+msgstr "Belassen Sie es so, außer, wenn Sie wissen, was sie tun."
 
 #: formspecs.lua:252
 msgid "Position:"
-msgstr ""
+msgstr "Position:"
 
 #: formspecs.lua:253
 msgid "Up"
-msgstr ""
+msgstr "Oben"
 
 #: formspecs.lua:254
 msgid "Down"
-msgstr ""
+msgstr "Unten"
 
 #: formspecs.lua:266
 msgid "Edit"
-msgstr ""
+msgstr "Bearbeiten"
